@@ -1,4 +1,4 @@
-### Welcome! 👋 Haengyeol Kim / Jeremy Kim / 김행열
+### Welcome! 👋 Jeremy Kim(Haengyeol Kim) / 김행열
 
 - An Enterprise AI and Agentic AI expert with hands-on experience in enterprise AI adoption and large-scale business transformation.
 Specializes in designing and implementing Enterprise AI solutions by integrating existing enterprise applications, frontier AI models, and modern AI development tools to enable intelligent workflow automation and next-generation business processes.
